@@ -1,0 +1,40 @@
+name: flutter_application_2026
+description: "نظام التقارير الهندسية الشامل"
+publish_to: 'none'
+
+version: 2.0.0+1
+
+environment:
+  sdk: ^3.11.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  pdf: ^3.10.8
+  printing: ^5.11.1
+  image_picker: ^1.1.2
+  shared_preferences: ^2.2.3
+  file_picker: ^11.0.2
+  fl_chart: ^0.70.2
+  intl: ^0.19.0
+  url_launcher: ^6.3.1
+  cupertino_icons: ^1.0.8
+  excel: ^4.0.6
+  hive_flutter: ^1.1.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+
+  fonts:
+    - family: Tajawal
+      fonts:
+        - asset: fonts/Tajawal-Regular.ttf
+        - asset: fonts/Tajawal-Bold.ttf
+          weight: 700
+        - asset: fonts/Tajawal-Medium.ttf
+          weight: 500
